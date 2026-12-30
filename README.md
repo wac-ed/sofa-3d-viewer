@@ -5,7 +5,8 @@ An interactive 3D sectional sofa for product pages, with a phone camera (AR) vie
 | File | What it is |
 | --- | --- |
 | `sofa-3d-viewer-ar.html` | The viewer. Model, textures, lighting and code are all in this one file. |
-| `index.html` | Opens the viewer when the site's main address is visited. |
+| `index.html` | Sample product page (made-up shop, name and price) with the 3D view built in. |
+| `img/` | Pictures for that page, rendered from the 3D model. |
 | `view-in-3d.js` | A "View in 3D" button that opens the viewer full screen. |
 | `example.html` | The button on a sample product picture. |
 | `sofa.jpg` | Sample picture, rendered from the 3D model. |
