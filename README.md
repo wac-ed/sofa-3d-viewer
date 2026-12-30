@@ -12,7 +12,7 @@ An interactive 3D sectional sofa for product pages, with a phone camera (AR) vie
 
 ## Add it to a page
 
-Upload `view-in-3d.js` and `sofa-3d-viewer-ar.html`. Put the button inside the picture's container, which needs `position: relative`:
+Upload `view-in-3d.js`, `sofa-3d-viewer-ar.html` and the `ar` folder. Put the button inside the picture's container, which needs `position: relative`:
 
 ```html
 <view-in-3d src="sofa-3d-viewer-ar.html" arm="left"></view-in-3d>
@@ -25,9 +25,13 @@ Upload `view-in-3d.js` and `sofa-3d-viewer-ar.html`. Put the button inside the p
 
 ## AR
 
-Needs an `https://` address and a phone browser. The sofa follows the phone as it tilts and turns, not as you walk. It assumes the phone is held about 1.45 m above the floor.
+"See it in your room" opens the phone's own AR: Quick Look on iPhone, Scene Viewer on Android. Both find the real floor and keep the sofa at true size (resizing is switched off).
+
+- Keep the `ar` folder beside `sofa-3d-viewer-ar.html`, on an `https://` address. It holds one file per arm side and person option: `.usdz` for iPhone, `.glb` for Android.
+- `vercel.json` sets the file types. On another host, serve `.usdz` as `model/vnd.usdz+zip` and `.glb` as `model/gltf-binary`.
+- If the `ar` folder is missing, the button falls back to a simple camera preview that cannot detect the floor.
 
 ## Before going live
 
-- The sofa's shape and size are estimated from a photo. Replace them with the maker's dimensions.
-- AR has been tested with a simulated phone and camera, not yet on a real device.
+- The sofa's size (about 297 x 198 x 79 cm) is estimated from a photo. The AR files must be regenerated with the maker's dimensions.
+- Test AR on a real iPhone and a real Android phone.
