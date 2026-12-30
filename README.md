@@ -25,13 +25,18 @@ Upload `view-in-3d.js`, `sofa-3d-viewer-ar.html` and the `ar` folder. Put the bu
 
 ## AR
 
-"See it in your room" opens the phone's own AR: Quick Look on iPhone, Scene Viewer on Android. Both find the real floor and keep the sofa at true size (resizing is switched off).
+"See it in your room" uses 8th Wall floor tracking in the page. It works from one floor level in real metres, so the sofa can only stand on and slide along the floor. It needs an `https://` address, camera and motion access, and an internet connection (the engine loads from jsDelivr, version 1.0.0).
 
-- Keep the `ar` folder beside `sofa-3d-viewer-ar.html`, on an `https://` address. It holds one file per arm side and person option: `.usdz` for iPhone, `.glb` for Android.
-- `vercel.json` sets the file types. On another host, serve `.usdz` as `model/vnd.usdz+zip` and `.glb` as `model/gltf-binary`.
-- If the `ar` folder is missing, the button falls back to a simple camera preview that cannot detect the floor.
+"Use my phone's own AR instead" opens Quick Look (iPhone) or Scene Viewer (Android) with the files in `ar`. Those can also land on tables. Without the `ar` folder this option is hidden.
+
+## Size
+
+280 L x 220 W x 75 H cm, from the maker's dimension drawing. The model was built from a photo and scaled to that size.
+
+## Third-party licence
+
+Floor tracking: 8th Wall XR Engine, (c) 2026 Niantic Spatial, Inc., used under the [XR Engine License Agreement](https://github.com/8thwall/engine/blob/main/LICENSE). Provided as is, without warranties. Keep the credit shown in the AR guide. three.js is MIT licensed.
 
 ## Before going live
 
-- The sofa's size (about 297 x 198 x 79 cm) is estimated from a photo. The AR files must be regenerated with the maker's dimensions.
 - Test AR on a real iPhone and a real Android phone.
