@@ -1,6 +1,6 @@
 # Sofa 3D viewer
 
-An interactive 3D sectional sofa for product pages, with a phone camera (AR) view and a person for scale.
+An interactive 3D sectional sofa for product pages, with a phone camera (AR) view.
 
 | File | What it is |
 | --- | --- |
